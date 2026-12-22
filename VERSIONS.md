@@ -12,5 +12,6 @@
 | v8 | 2026-12-22 | Factory map link (contact card, footer address) and coordinates for Google |
 | v9 | 2026-12-22 | Size chart section and its menu item removed for now |
 | v10 | 2026-12-22 | Own domain ktgarment.com (canonical, share picture and Google data links) |
+| v11 | 2026-12-22 | Order form: colour swatches per fabric (multi-pick), embroidery or screen/DTF chosen per logo spot, tap +/− size pickers for women and men (XXS–9XL) with a total-only fallback |
 
 To go back to an older version: tell Claude "ກັບໄປ vN".
