@@ -9,5 +9,6 @@
 | v5 | 2026-12-22 | Fabrics = name + real shirt photo (no swatches), hero fact tiles removed, 40 selected portfolio photos with "see all" button, company history section, full address, share picture, one floating button |
 | v6 | 2026-12-22 | Blank polo colours 14 → 16: dark grey, black with red trim |
 | v7 | 2026-12-22 | Hero = 6 cut-out garments (no background), Meow Meow removed; 30 client logos with Lao Skyway and Anousith first; 7 services (+ DTF film, + small embroidery) with new photos; "more than 40 colours" for polo and T-shirt; 9 weaker gallery pictures out, 12 new ones in; order form + 2 job types |
+| v8 | 2026-12-22 | Factory map link (contact card, footer address) and coordinates for Google |
 
 To go back to an older version: tell Claude "ກັບໄປ vN".
