@@ -15,5 +15,6 @@
 | v11 | 2026-12-22 | Order form: colour swatches per fabric (multi-pick), embroidery or screen/DTF chosen per logo spot, tap +/− size pickers for women and men (XXS–9XL) with a total-only fallback |
 | v12 | 2026-12-22 | Order form: only fabrics that fit the chosen shirt (polo / T-shirt), T-shirt sizes S–5XL not split women/men, quantity only for own-shirt, DTF film and small embroidery jobs |
 | v13 | 2026-12-22 | Phone menu button, corrected wording (KT team does it all; production slot after confirming), Lao words no longer split across lines, small WebP pictures for faster loading, sitemap and robots.txt, new T-shirt service photo |
+| v14 | 23/12/2026 | Phone-first: bottom bar ໂທ / WhatsApp / ສັ່ງເສື້ອ on phones, order form full screen with fixed title + close and sticky send button, bigger tap targets (+/−, method buttons, language), small text 13→14px. Backup index_v13.bak.html |
 
 To go back to an older version: tell Claude "ກັບໄປ vN".
