@@ -7,5 +7,6 @@
 | v3 | 2026-12-20 | Order form that sends to WhatsApp, yellow "ສັ່ງເສື້ອ" button, ticker band, SEO title/description/OG/LocalBusiness data |
 | v4 | 2026-12-20 | Lao/English switch (button in header, `?lang=en` link), Home-screen icon + manifest, VERSIONS.md |
 | v5 | 2026-12-22 | Fabrics = name + real shirt photo (no swatches), hero fact tiles removed, 40 selected portfolio photos with "see all" button, company history section, full address, share picture, one floating button |
+| v6 | 2026-12-22 | Blank polo colours 14 → 16: dark grey, black with red trim |
 
 To go back to an older version: tell Claude "ກັບໄປ vN".
