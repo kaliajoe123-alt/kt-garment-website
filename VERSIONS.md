@@ -22,4 +22,5 @@
 
 To go back to an older version: tell Claude "ກັບໄປ vN".
 
-| v16 (preview) | 23/12/2026 | New page /guide "ວິທີເລືອກເສື້ອຢູນິຟອມ": tap helper (up to 6 questions) → recommendation + prefilled order form (/?order&type=&fab=&p0..p4=&help=&nt=); fabric texts; emb vs DTF; how to order. Home: hero button + footer link to /guide, opening hours in contact + JSON-LD. Source src/v16guide.py (called from v15.py), guide.css, guide.js. |
+| v16 | 23/12/2026 | New page /guide "ວິທີເລືອກເສື້ອຢູນິຟອມ": tap helper (up to 6 questions) → recommendation + prefilled order form (/?order&type=&fab=&p0..p4=&help=&nt=); fabric texts; emb vs DTF; how to order. Home: hero button + footer link to /guide, opening hours in contact + JSON-LD. Source src/v16guide.py (called from v15.py), guide.css, guide.js. |
+| v16 | 23/12/2026 | Joe OK. Home #fabric: polo + T-shirt fabric groups with properties (from src/v16guide.py POLO_F/TEE_F via src/v16home.py); gallery +7 DTF works (img/g_d_*, src/v16dtf.py) and filter chip ສະກີນ/DTF. |
