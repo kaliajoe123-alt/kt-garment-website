@@ -62,7 +62,7 @@ function result(){
  const warn=f==='Polyester'&&Object.values(sp).includes(EMB)?'ຖ້າໂລໂກ້ມີລາຍລະອຽດຫຼາຍ ເຮົາອາດແນະນຳ DTF ແທນປັກ ເພາະຜ້າບາງ.':'';
  const nt=['ຈາກໜ້າແນະນຳ: '+({staff:'ພະນັກງານ/ຢູນິຟອມ',event:'ງານກິດຈະກຳ',team:'ທີມ',shop:'ຮ້ານຄ້າ/ຄາເຟ່',own:'ມີເສື້ອແລ້ວ'}[A.use]),'ຈຳນວນປະມານ '+A.qty+' ໂຕ'].join(' · ');
  const P=new URLSearchParams();P.set('order','');P.set('type',s);if(f)P.set('fab',f);for(const [k,v] of Object.entries(sp))P.set('p'+k,v);if(unsure)P.set('help','1');P.set('nt',nt);
- const msg=['ສະບາຍດີ KT GARMENT, ຢາກໄດ້ເສື້ອຕາມທີ່ໜ້າແນະນຳ:','• '+(own?'ປັກ/ພິມ ໃສ່ເສື້ອຂອງຂ້ອຍເອງ':s+(f?' ຜ້າ '+f:'')),'• ໂລໂກ້: '+logo,'• ຈຳນວນປະມານ '+A.qty+' ໂຕ'].join('\n');
+ const msg=['ສະບາຍດີ KT GARMENT (ຈາກເວັບ), ຢາກໄດ້ເສື້ອຕາມທີ່ໜ້າແນະນຳ:','• '+(own?'ປັກ/ພິມ ໃສ່ເສື້ອຂອງຂ້ອຍເອງ':s+(f?' ຜ້າ '+f:'')),'• ໂລໂກ້: '+logo,'• ຈຳນວນປະມານ '+A.qty+' ໂຕ'].join('\n');
  el.innerHTML=`<p class="pg">ສຳເລັດ<span class="bar"><i style="width:100%"></i></span></p><h3 tabindex="-1">ແນະນຳສຳລັບທ່ານ</h3><ul class="rs">`
   +(own?line('ງານ','ປັກ/ພິມ ໃສ່ເສື້ອຂອງທ່ານ','ເອົາເສື້ອ ຫຼື ສິນຄ້າມາທີ່ໂຮງງານບ້ານໂພນເຄັງ'):line('ເສື້ອ',s,'')+line('ຜ້າ',f,WHY[f]||''))
   +line('ໂລໂກ້',logo,unsure?'ເຮົາຈະແນະນຳຈຸດ ແລະ ວິທີທີ່ເໝາະກັບໂລໂກ້ຂອງທ່ານ':warn)
