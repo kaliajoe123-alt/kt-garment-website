@@ -2,7 +2,7 @@
 // T-shirt fabrics from KT colour cards. No prices. Sends to the order form on / (?order&type=&fab=&p0..p4=&help=&nt=).
 (()=>{
 const el=document.getElementById('pick');if(!el)return;
-const POLO='ເສື້ອໂປໂລ',TEE='ເສື້ອຍືດ',OWN='ຮັບປັກ/ພິມ ໃສ່ເສື້ອຂອງລູກຄ້າເອງ',EMB='ປັກ',DTF='ສະກີນ/DTF';
+const POLO='ເສື້ອໂປໂລ',TEE='ເສື້ອຢືດ',OWN='ຮັບປັກ/ພິມ ໃສ່ເສື້ອຂອງລູກຄ້າເອງ',EMB='ປັກ',DTF='ສະກີນ/DTF';
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const A={};let i=0;
 const Q=[
