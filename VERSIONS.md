@@ -17,5 +17,6 @@
 | v13 | 2026-12-22 | Phone menu button, corrected wording (KT team does it all; production slot after confirming), Lao words no longer split across lines, small WebP pictures for faster loading, sitemap and robots.txt, new T-shirt service photo |
 | v14 | 23/12/2026 | Phone-first: bottom bar ໂທ / WhatsApp / ສັ່ງເສື້ອ on phones, order form full screen with fixed title + close and sticky send button, bigger tap targets (+/−, method buttons, language), small text 13→14px. Backup index_v13.bak.html |
 | v15 | 2026-12-23 | Google search: new pages /polo, /tshirt, /embroidery, /screen-dtf and English /en (built by src/v15.py), page title and description with "ວຽງຈັນ", business + website data for Google, footer links, sitemap with all pages, llms.txt. Backup index_v14.bak.html |
+| v15.1 | 2026-12-23 | Delivery wording removed on all pages (Joe: write only ຜະລິດ). Backup index_v15.bak.html |
 
 To go back to an older version: tell Claude "ກັບໄປ vN".
