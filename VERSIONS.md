@@ -21,3 +21,5 @@
 | v15.2 | 2026-12-23 | "ວຽງຈັນ" removed from page headings and footer links (kept in the address and the Google title); fabric details added on /polo and /tshirt, linked from the home fabric section. Backup index_v15_1.bak.html |
 
 To go back to an older version: tell Claude "ກັບໄປ vN".
+
+| v16 (preview) | 23/12/2026 | New page /guide "ວິທີເລືອກເສື້ອຢູນິຟອມ": tap helper (up to 6 questions) → recommendation + prefilled order form (/?order&type=&fab=&p0..p4=&help=&nt=); fabric texts; emb vs DTF; how to order. Home: hero button + footer link to /guide, opening hours in contact + JSON-LD. Source src/v16guide.py (called from v15.py), guide.css, guide.js. |
