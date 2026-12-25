@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://ktgarment.com/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://ktgarment.com/polo</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://ktgarment.com/tshirt</loc><lastmod>2026-12-25</lastmod></url>
@@ -7,4 +7,52 @@
   <url><loc>https://ktgarment.com/screen-dtf</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://ktgarment.com/guide</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://ktgarment.com/en</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://ktgarment.com/portfolio</loc><lastmod>2026-12-25</lastmod>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_c18_1.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_r_jdb.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_c28_0.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_c15_0.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_c17_0.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_c12_0.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_c34_0.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_d_teach.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_r_skp.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_r_simsav.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_c00_1.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_c00_0.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_c08_1.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_c43_0.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_r_waan.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_d_chef.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_c32_1.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_r_vv.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_r_vone.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_c13_1.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_r_viisa.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_d_ny26.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_r_kham.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_r_pa.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_r_sky.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_c05_0.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_cST_0.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_c07_0.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_c10_0.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_c21_0.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_c27_1.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_c01_2.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_r_sps.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_c09_0.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_r_kpn.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_r_all.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_r_trade.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_r_tradeemb.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_c31_0.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_r_uxo.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_c41_0.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_r_toun.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_d_bou9.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_r_phita.webp</image:loc></image:image>
+    <image:image><image:loc>https://ktgarment.com/img/t/g_d_tosa.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://ktgarment.com/price</loc><lastmod>2026-12-25</lastmod></url>
 </urlset>
