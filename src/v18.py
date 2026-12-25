@@ -19,8 +19,8 @@ HEAD = {  # page: (title, description)
    'ໂຮງງານຮັບປັກໂລໂກ້ ໃນວຽງຈັນ: ປັກເສື້ອ, ປັກຊື່, ປັກອາມ, ປັກໝວກ, ກະເປົາ ແລະ ຜ້າກັນເປື້ອນ. ເອົາເສື້ອມາເອງກໍໄດ້, ໂຕດຽວກໍຮັບ. ' + TEL),
  'screen-dtf.html': ('ຮັບສະກີນເສື້ອ ພິມເສື້ອ ພິມຟີມ DTF ວຽງຈັນ | KT GARMENT',
    'ຮັບສະກີນເສື້ອ (ສະກຣີນເສື້ອ), ພິມເສື້ອ ແລະ ພິມຟີມ DTF ສີເຕັມ ໃນວຽງຈັນ. ເອົາເສື້ອມາເອງກໍໄດ້, ບໍ່ມີຂັ້ນຕ່ຳ. ' + TEL),
- 'en.html': ('Garment Factory in Vientiane, Laos: Uniforms, Polo Shirts, Embroidery | KT GARMENT',
-   'KT GARMENT is a garment factory in Vientiane, Laos. Custom uniforms, polo shirts and T-shirts with logo embroidery, screen and DTF printing. No minimum order. Call or WhatsApp +856 20 5446 3757.'),
+ 'en.html': ('Garment Factory in Laos: Uniforms & Polo Shirts | KT GARMENT',
+   'Garment factory in Vientiane, Laos. Custom uniforms, polo shirts and T-shirts with embroidery or printing. No minimum order. WhatsApp +856 20 5446 3757.'),
 }
 MINQ = '<h3>ສັ່ງໜ້ອຍສຸດຈັກໂຕ?</h3><p>ບໍ່ມີຂັ້ນຕ່ຳ. ໂຕດຽວກໍຮັບ.</p>'
 qa = lambda q, a: f'<div><h3>{q}</h3><p>{a}</p></div>'
