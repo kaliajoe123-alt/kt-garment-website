@@ -46,3 +46,8 @@ footer{background:#0a1c3a;color:#b8c7de;font-size:15px;padding:18px max(5vw,16px
 .pf figcaption small{display:block;font-weight:400;font-size:14px;color:var(--mut)}
 .tw{overflow-x:auto;margin-top:22px;border:1px solid var(--line);border-radius:16px;background:var(--bg)}.tw table{width:100%;border-collapse:collapse;font-size:16px}.tw th,.tw td{text-align:left;padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:top}.tw tr:last-child td{border-bottom:0}.tw th{font-size:15px;color:var(--mut)}.tick a{color:var(--link);font-weight:700}
 @media(max-width:600px){.tw thead{display:none}.tw tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}.tw tbody tr:last-child{border-bottom:0}.tw td{display:block;border:0;padding:0}.tw td:first-child{font-weight:700}.tw td:nth-child(2){color:var(--mut);font-size:15px}}
+/* v23 */
+.un .fc{grid-template-columns:minmax(0,1fr)}.un .fc img{aspect-ratio:4/3}
+@media(min-width:601px) and (max-width:900px){.fz.un{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cols{display:grid;grid-template-columns:repeat(8,1fr);gap:14px;margin-top:22px}.cols figure{margin:0;text-align:center}.cols img{width:100%;height:auto;border-radius:12px;display:block}.cols figcaption{font-size:15px;margin-top:6px}
+@media(max-width:900px){.cols{grid-template-columns:repeat(4,1fr);gap:10px}.cols figcaption{font-size:14px}}
