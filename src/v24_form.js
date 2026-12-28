@@ -22,7 +22,10 @@ const sumG=(k,g)=>Object.values((Q[k]||{})[g]||{}).reduce((a,b)=>a+b,0),sumS=k=>
 const setQ=(k,g,z,n)=>{const o=(Q[k]=Q[k]||{});o[g]=o[g]||{};if(n)o[g][z]=n;else delete o[g][z]};
 // one colour swapped for another: its sizes move along
 function syncCols(){const nk=keys();
- if(nk.join('|')!==prev.join('|')){const mv=(a,b)=>{Q[b]=Q[a]||{};QT[b]=QT[a]||'';delete Q[a];delete QT[a]};
+ if(nk.join('|')!==prev.join('|')){
+  if(nk[0]===''&&prev.length>1){ // fabric changed: its colours are gone, keep every piece by adding the sizes together
+   const a={},ks=prev;let left=0;for(const k of ks){for(const g in Q[k]||{})for(const z in Q[k][g]){(a[g]=a[g]||{})[z]=(a[g][z]||0)+Q[k][g][z]}if(!sumS(k))left+=sumK(k);delete Q[k];delete QT[k]}
+   Q['']=a;QT['']=!sumS('')&&left?String(left):'';prev=['']}const mv=(a,b)=>{Q[b]=Q[a]||{};QT[b]=QT[a]||'';delete Q[a];delete QT[a]};
   if(nk.length===1||prev.join()===''){const from=prev.find(k=>!nk.includes(k)&&(sumS(k)||QT[k]));if(from!=null&&!sumS(nk[0])&&!QT[nk[0]])mv(from,nk[0])}
   prev=nk}
  if(!nk.includes(ac))ac=nk[0]}
@@ -124,9 +127,11 @@ $i('of-list').addEventListener('click',e=>{const b=e.target.closest('button');if
  if(b.dataset.r!=null){const i=+b.dataset.r;ITEMS.splice(i,1);if(ed>i)ed--;clr();drawItems();save();return}
  let i=+b.dataset.e;if(typeV()){const m=missing();if(m){fail(...m);return}keep()}
  ed=i;put(ITEMS[i].r);drawItems();save();$i('of-cur').scrollIntoView({block:'start',behavior:smooth()})});
+let had=0;
 // "no logo" and a chosen spot cannot both be true
 f.addEventListener('change',e=>{const n=e.target.name,E=f.elements;
  if(n==='type'){drawType();drawItems()}
+ if(n==='fab'&&had)swh.textContent='ປ່ຽນຜ້າແລ້ວ, ກະລຸນາເລືອກສີໃໝ່ ແລະ ກວດຈຳນວນຄືນ.';had=cols().length;
  if(n==='cl'||n==='fab')drawSz();
  if(n==='qun'){if(E.qun.checked){Q={};QT={};E.fq.value=E.fm.value=''}drawSz()}
  if(n==='nologo'&&E.nologo.checked){E.logohelp.checked=false;f.querySelectorAll('#of-pos input[value=""]').forEach(x=>{x.checked=true})}
@@ -134,6 +139,7 @@ f.addEventListener('change',e=>{const n=e.target.name,E=f.elements;
 // keep the order if the page reloads or another KT page is opened (this tab only)
 const DK='kt-order2';
 const save=()=>{try{const o={};for(const n of ORDER)o[n]=f.elements[n].value;sessionStorage.setItem(DK,JSON.stringify({o,c:raw(),I:ITEMS,ed,sent}))}catch(e){}};
+f.addEventListener('keydown',e=>{if(e.key==='Enter'&&/^(text|tel|date|radio|checkbox)$/.test(e.target.type)){e.preventDefault();e.target.blur()}}); // Enter must not send a half-filled order
 f.addEventListener('input',()=>{clr();save()});f.addEventListener('change',()=>{clr();save()});
 const WA='https://wa.me/8562054463757?text=';
 function showDone(){$i('of-pv').textContent=sent;const u=WA+encodeURIComponent(sent);$i('of-go').href=u;$i('of-long').hidden=u.length<7500;f.hidden=true;done.hidden=false;d.scrollTop=0}

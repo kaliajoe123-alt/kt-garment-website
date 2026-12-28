@@ -56,8 +56,9 @@ css = '''.of .shd{display:block;font-weight:800;color:light-dark(var(--blue),#8f
 .of #of-done .send{margin-top:10px}
 '''
 t = sub1(t, '@media(max-width:520px){.of .szg{', css + '@media(max-width:520px){.of .szg{')
+t = sub1(t, '.of .seg label{min-width:0;padding:0 9px;', '.of .seg label{min-width:44px;padding:0 8px;')
 # ---- English ----
-EN = {'ຊະນິດ ແລະ ສີ': 'Type and colour', 'ວັນທີ ແລະ ຂໍ້ມູນຕິດຕໍ່': 'Date and your details', 'ໂລໂກ້': 'Logo', 'ຈຳນວນ': 'Quantity', 'ໝວກ': 'Caps', 'ຜ້າກັນເປື້ອນ': 'Aprons',
+EN = {'ປ່ຽນຜ້າແລ້ວ, ກະລຸນາເລືອກສີໃໝ່ ແລະ ກວດຈຳນວນຄືນ.': 'Fabric changed, please pick the colours again and check the quantity.', 'ຊະນິດ ແລະ ສີ': 'Type and colour', 'ວັນທີ ແລະ ຂໍ້ມູນຕິດຕໍ່': 'Date and your details', 'ໂລໂກ້': 'Logo', 'ຈຳນວນ': 'Quantity', 'ໝວກ': 'Caps', 'ຜ້າກັນເປື້ອນ': 'Aprons',
  'ບໍ່ສັ່ງເພີ່ມແລ້ວ? ໃສ່ຂໍ້ມູນຕິດຕໍ່ດ້ານລຸ່ມ ແລ້ວກົດສົ່ງ.': 'Nothing more to add? Fill in your details below and send.', 'ພິມຕົວເລກ ຫຼື ກົດ + ຂອງແຕ່ລະໄຊສ໌.': 'Type a number or tap + for each size.',
  'ຂະໜາດລາຍ (ກວ້າງ × ສູງ, cm)': 'Design size (width × height, cm)', 'ເຊັ່ນ: 10 × 8 cm': 'e.g. 10 × 8 cm', 'ຈຳນວນແຜ່ນ': 'Number of prints', 'ຫຼື ຄວາມຍາວຟີມ (ແມັດ)': 'or film length (metres)',
  'ລາຍລະອຽດຂອງລາຍການນີ້': 'Details for this item', 'ເຊັ່ນ: ແບບ, ຂະໜາດລາຍ, ຊື່ທີ່ຢາກປັກ': 'e.g. style, design size, names to embroider', '+ ເພີ່ມລາຍການອື່ນ': '+ Add another item', 'ບັນທຶກລາຍການນີ້': 'Save this item', 'ຍົກເລີກລາຍການນີ້': 'Cancel this item',
