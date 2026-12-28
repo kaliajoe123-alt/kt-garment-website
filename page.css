@@ -51,3 +51,5 @@ footer{background:#0a1c3a;color:#b8c7de;font-size:15px;padding:18px max(5vw,16px
 @media(min-width:601px) and (max-width:900px){.fz.un{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .cols{display:grid;grid-template-columns:repeat(8,1fr);gap:14px;margin-top:22px}.cols figure{margin:0;text-align:center}.cols img{width:100%;height:auto;border-radius:12px;display:block}.cols figcaption{font-size:15px;margin-top:6px}
 @media(max-width:900px){.cols{grid-template-columns:repeat(4,1fr);gap:10px}.cols figcaption{font-size:14px}}
+/* v25 */
+.kf{margin:22px 0 0;border-top:1px solid var(--line)}.kf div{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:4px 24px;padding:12px 0;border-bottom:1px solid var(--line)}.kf dt{font-weight:700}.kf dd{margin:0}@media(max-width:600px){.kf div{grid-template-columns:minmax(0,1fr)}}
