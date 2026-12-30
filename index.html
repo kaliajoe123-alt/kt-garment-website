@@ -307,6 +307,13 @@ dialog::backdrop{background:rgba(5,12,25,.88)}
 @media(max-width:520px){.of .g2{grid-template-columns:1fr}.ofab{padding:10px 18px}}
 .kf{margin:22px 0 0;border-top:1px solid var(--line)}.kf div{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:4px 24px;padding:12px 0;border-bottom:1px solid var(--line)}.kf dt{font-weight:700}.kf dd{margin:0}@media(max-width:600px){.kf div{grid-template-columns:minmax(0,1fr)}}.kfh{margin-top:48px}
 .rv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:24px}.rv blockquote{margin:0;padding:24px;border-radius:16px;background:var(--card);display:flex;flex-direction:column;justify-content:center;gap:12px}.rv blockquote p{margin:0;font-size:20px;font-weight:700;line-height:1.6}.rv cite{font-style:normal;color:var(--mut);font-size:15px}.rv figure{margin:0;grid-column:1;grid-row:1/3}.rv img{width:100%;height:auto;aspect-ratio:10/7;object-fit:cover;border-radius:16px}.rv figcaption{margin-top:8px;font-size:15px}@media(max-width:600px){.rv{grid-template-columns:minmax(0,1fr)}.rv figure{grid-column:auto;grid-row:auto}}
+.real{position:absolute;top:8px;left:8px;padding:2px 10px;border-radius:999px;background:#0f7a43;color:#fff;font-size:14px;font-weight:700;line-height:1.6}
+.work .ph{position:relative}
+.cat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}.cat.sv{grid-template-columns:repeat(5,minmax(0,1fr))}.h2b{margin-top:44px}
+.cat .s{grid-column:auto!important;color:inherit;text-decoration:none;transition:border-color .2s}.cat .s:hover{border-color:var(--blue)}.cat h3::after{content:" ›";color:var(--link,#2f62ad)}
+.btn.whi{background:#fff;color:#0d1b33}.btn.whi:hover{background:#e6eefb}
+button.lg{font:inherit;cursor:pointer;width:100%}button.lg:hover{border-color:var(--blue)}
+@media(max-width:900px){.cat,.cat.sv{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.cat.sv .s:last-child{grid-column:1/-1!important}.cat:not(.sv) .s img{aspect-ratio:4/3!important}}
 </style>
 <style>
 .lang{display:inline-flex;flex:none;border:1.5px solid var(--line);border-radius:999px;overflow:hidden}
@@ -379,7 +386,7 @@ html[lang=en] h1,html[lang=en] h2{letter-spacing:-.01em}
   <div class="wrap">
     <a class="brand" href="#top"><img src="img/t/kt_logo.webp" alt="KT" width="64" height="36"><b>KT GARMENT</b></a>
     <nav class="links" id="menu" aria-label="ເມນູ">
-      <a href="#work">ຜົນງານ</a><a href="#services">ບໍລິການ</a><a href="#styles">ແບບໂປໂລ</a><a href="#fabric">ຜ້າ ແລະ ສີ</a><a href="#about">ກ່ຽວກັບເຮົາ</a><a href="#price">ລາຄາ</a><a class="mg" href="/guide">ວິທີເລືອກເສື້ອ</a><a href="#order">ວິທີສັ່ງ</a><a href="#contact">ຕິດຕໍ່</a>
+      <a href="#services">ສິນຄ້າ</a><a href="#work">ຜົນງານ</a><a href="#clients">ລູກຄ້າ</a><a class="mg" href="#styles">ແບບໂປໂລ</a><a href="#fabric">ຜ້າ ແລະ ສີ</a><a href="#about">ກ່ຽວກັບເຮົາ</a><a href="#price">ລາຄາ</a><a class="mg" href="/guide">ວິທີເລືອກເສື້ອ</a><a href="#order">ວິທີສັ່ງ</a><a href="#contact">ຕິດຕໍ່</a>
     </nav>
     <div class="lang" role="group" aria-label="ພາສາ"><button type="button" data-lang="lo" aria-pressed="true">ລາວ</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
     <a class="btn wa" aria-label="WhatsApp" href="https://wa.me/8562054463757?text=%E0%BA%AA%E0%BA%B0%E0%BA%9A%E0%BA%B2%E0%BA%8D%E0%BA%94%E0%BA%B5%20KT%20GARMENT%20%28%E0%BA%88%E0%BA%B2%E0%BA%81%E0%BB%80%E0%BA%A7%E0%BA%B1%E0%BA%9A%29" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#i-wa"/></svg><span>ທັກ WhatsApp</span></a>
@@ -395,9 +402,9 @@ html[lang=en] h1,html[lang=en] h2{letter-spacing:-.01em}
         <h1>ໂຮງງານຕັດຫຍິບ ເສື້ອຢູນິຟອມ ຕາມແບບຂອງທ່ານ</h1>
         <p class="lead">ຕັດຫຍິບເສື້ອຢືດ ແລະ ເສື້ອໂປໂລເອງ ມີຫຼາຍກວ່າ 40 ສີ, ປັກໂລໂກ້, ສະກີນ ແລະ DTF. ອອກແບບ Mockup ໃຫ້ເບິ່ງກ່ອນ ຈົນກວ່າຈະພໍໃຈ.</p>
         <div class="cta">
-          <a class="btn wa" href="https://wa.me/8562054463757?text=%E0%BA%AA%E0%BA%B0%E0%BA%9A%E0%BA%B2%E0%BA%8D%E0%BA%94%E0%BA%B5%20KT%20GARMENT%20%28%E0%BA%88%E0%BA%B2%E0%BA%81%E0%BB%80%E0%BA%A7%E0%BA%B1%E0%BA%9A%29" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#i-wa"/></svg>ທັກສັ່ງເສື້ອ</a>
-          <button type="button" class="btn yel" data-order>ກອກຟອມສັ່ງເສື້ອ</button>
-          <a class="btn ghost" href="#work">ເບິ່ງຜົນງານ</a>
+          <a class="btn yel" href="#services">ເບິ່ງສິນຄ້າ</a>
+          <a class="btn whi" href="#work">ເບິ່ງຜົນງານ</a>
+          <a class="btn ghost" href="https://wa.me/8562054463757?text=%E0%BA%AA%E0%BA%B0%E0%BA%9A%E0%BA%B2%E0%BA%8D%E0%BA%94%E0%BA%B5%20KT%20GARMENT%20%28%E0%BA%88%E0%BA%B2%E0%BA%81%E0%BB%80%E0%BA%A7%E0%BA%B1%E0%BA%9A%29" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#i-wa"/></svg>ທັກ WhatsApp</a>
           <a class="btn ghost" href="/guide">ຊ່ວຍເລືອກເສື້ອ</a>
         </div>
       </div>
@@ -407,10 +414,21 @@ html[lang=en] h1,html[lang=en] h2{letter-spacing:-.01em}
 </section>
 
 <div class="tick" aria-hidden="true"><div class="t"><span>ຕັດ <i>✦</i> ຫຍິບ <i>✦</i> ປັກ <i>✦</i> ສະກີນ <i>✦</i> DTF <i>✦</i> ພິມຟີມ DTF <i>✦</i> ຮັບປັກຍ່ອຍ <i>✦</i> ຫຼາຍກວ່າ 40 ສີ <i>✦</i></span><span>ຕັດ <i>✦</i> ຫຍິບ <i>✦</i> ປັກ <i>✦</i> ສະກີນ <i>✦</i> DTF <i>✦</i> ພິມຟີມ DTF <i>✦</i> ຮັບປັກຍ່ອຍ <i>✦</i> ຫຼາຍກວ່າ 40 ສີ <i>✦</i></span><span>ຕັດ <i>✦</i> ຫຍິບ <i>✦</i> ປັກ <i>✦</i> ສະກີນ <i>✦</i> DTF <i>✦</i> ພິມຟີມ DTF <i>✦</i> ຮັບປັກຍ່ອຍ <i>✦</i> ຫຼາຍກວ່າ 40 ສີ <i>✦</i></span><span>ຕັດ <i>✦</i> ຫຍິບ <i>✦</i> ປັກ <i>✦</i> ສະກີນ <i>✦</i> DTF <i>✦</i> ພິມຟີມ DTF <i>✦</i> ຮັບປັກຍ່ອຍ <i>✦</i> ຫຼາຍກວ່າ 40 ສີ <i>✦</i></span></div></div>
+<section class="band svc" id="services">
+  <div class="wrap">
+    <h2>ສິນຄ້າ</h2>
+    <p class="lead">ກົດເບິ່ງຮູບ ແລະ ລາຍລະອຽດຂອງແຕ່ລະຢ່າງ.</p>
+    <div class="cat"><a class="s" href="/polo"><img src="img/t/s_polo.webp" alt="ເສື້ອໂປໂລຫຼາຍສີ" loading="lazy"><div><h3>ເສື້ອໂປໂລ</h3><p>ສີດຽວ ຫຼື ແຕ່ງສີ, ມີຫຼາຍກວ່າ 40 ສີ.</p></div></a><a class="s" href="/tshirt"><img src="img/t/s_tee.webp" alt="ເສື້ອຢືດສັ່ງຜະລິດ" loading="lazy"><div><h3>ເສື້ອຢືດ</h3><p>ຄໍມົນ ສຳລັບທີມ, ງານອີເວັ້ນ ແລະ ຮ້ານຄ້າ.</p></div></a><a class="s" href="/jacket"><img src="img/t/g_r_sps.webp" alt="ແຈັກເກັດ SPS" loading="lazy"><div><h3>ແຈັກເກັດ</h3><p>ຊຸດຊ່າງ ແລະ ແຈັກເກັດທີມງານ.</p></div></a><a class="s" href="/cap"><img src="img/t/g_r_kpn.webp" alt="ໝວກ KPN" loading="lazy"><div><h3>ໝວກ</h3><p>ປັກ ຫຼື ພິມໂລໂກ້ໜ້າໝວກ.</p></div></a><a class="s" href="/apron"><img src="img/t/g_n_dao.webp" alt="ຜ້າກັນເປື້ອນ Dao Coffee" loading="lazy"><div><h3>ຜ້າກັນເປື້ອນ</h3><p>ສຳລັບຄາເຟ່ ແລະ ຮ້ານອາຫານ.</p></div></a><a class="s" href="/bag"><img src="img/t/g_r_waan.webp" alt="ກະເປົາຜ້າ Waan Bakehouse" loading="lazy"><div><h3>ກະເປົາຜ້າ</h3><p>ໃສ່ໂລໂກ້ຮ້ານ ຫຼື ງານກິດຈະກຳ.</p></div></a></div>
+    <p class="note fdl"><a href="/uniform">ເລືອກຢູນິຟອມຕາມປະເພດວຽກ</a></p>
+    <h2 class="h2b">ບໍລິການປັກ ແລະ ພິມ</h2>
+    <div class="cat sv"><a class="s" href="/embroidery"><img src="img/t/s_emb.webp" alt="ໂລໂກ້ປັກ" loading="lazy"><div><h3>ປັກໂລໂກ້</h3><p>ເຄື່ອງປັກຫຼາຍຫົວ ລາຍລະອຽດຄົມ ທົນທານ ໃຊ້ໄດ້ດົນ.</p></div></a><a class="s" href="/screen-dtf"><img src="img/t/s_print.webp" alt="ເສື້ອພິມລາຍສີສັນ" loading="lazy"><div><h3>ສະກີນ ແລະ DTF</h3><p>ພິມລາຍສີສັນເຕັມ ຊັດ ຕິດແໜ້ນ ທັງໂລໂກ້ນ້ອຍ ແລະ ລາຍໃຫຍ່ເຕັມຫຼັງ.</p></div></a><a class="s" href="/embroidery"><img src="img/t/s_own.webp" alt="ໂລໂກ້ປັກໃສ່ເສື້ອລູກຄ້າ" loading="lazy"><div><h3>ຮັບປັກ/ພິມ ໃສ່ເສື້ອລູກຄ້າ</h3><p>ມີເສື້ອ ຫຼື ສິນຄ້າຢູ່ແລ້ວ? ເອົາມາໃຫ້ເຮົາປັກ ຫຼື ພິມໂລໂກ້ໃຫ້ໄດ້.</p></div></a><a class="s" href="/screen-dtf"><img src="img/t/s_film.webp" alt="ຟີມ DTF ພິມສີເຕັມ" loading="lazy"><div><h3>ພິມຟີມ DTF</h3><p>ສົ່ງລາຍມາ ເຮົາພິມເປັນຟີມ DTF ສີເຕັມ ພ້ອມເອົາໄປຮີດໃສ່ເສື້ອເອງໄດ້ເລີຍ.</p></div></a><a class="s" href="/embroidery"><img src="img/t/s_small.webp" alt="ເຄື່ອງປັກກຳລັງປັກໂລໂກ້" loading="lazy"><div><h3>ຮັບປັກຍ່ອຍທຸກຢ່າງ</h3><p>ປັກຊື່, ໂລໂກ້, ອາມ, ໝວກ, ກະເປົາ, ຜ້າກັນເປື້ອນ, ແຈັກເກັດ. ໜ້ອຍ ຫຼື ຫຼາຍ ເອົາມາໃຫ້ເຮົາປັກໄດ້.</p></div></a></div>
+  </div>
+</section>
+
 <section class="band clients" id="clients">
   <div class="wrap">
     <h2>ອົງກອນ ແລະ ບໍລິສັດ ທີ່ເລືອກ KT</h2>
-    <p class="lead">ສ່ວນໜຶ່ງຂອງລູກຄ້າທີ່ໄວ້ໃຈໃຫ້ເຮົາຜະລິດເສື້ອ.</p>
+    <p class="lead">ສ່ວນໜຶ່ງຂອງລູກຄ້າທີ່ໄວ້ໃຈໃຫ້ເຮົາຜະລິດເສື້ອ. <span>ກົດໂລໂກ້ ເພື່ອເບິ່ງງານທີ່ເຮັດໃຫ້.</span></p>
     <div class="lgrid" id="logos"></div>
     <p class="lgm"><button type="button" class="btn ghost" id="lgm" aria-expanded="false" aria-controls="logos">ເບິ່ງລູກຄ້າທັງໝົດ</button></p>
   </div>
@@ -428,28 +446,11 @@ html[lang=en] h1,html[lang=en] h2{letter-spacing:-.01em}
     <div class="grid" id="grid"></div>
     <p class="more"><button type="button" class="btn ghost" id="more">ເບິ່ງຜົນງານທັງໝົດ</button></p>
     <p class="note fdl" style="text-align:center"><a href="/portfolio">ເບິ່ງຜົນງານຕາມປະເພດທຸລະກິດ</a></p>
-    <p class="note">ມີທັງຮູບຖ່າຍງານຈິງ ແລະ ຮູບແບບ (Mockup) ທີ່ເຮັດໃຫ້ລູກຄ້າ.</p>
+    <p class="note">ປ້າຍ "ງານຈິງ" ແມ່ນຮູບຖ່າຍເສື້ອ ຫຼື ສິນຄ້າທີ່ເຮັດແລ້ວ. ຮູບອື່ນມີທັງຮູບຖ່າຍ ແລະ ຮູບແບບ (Mockup).</p>
   </div>
 </section>
 
 <section class="band" id="reviews"><div class="wrap"><h2>ລູກຄ້າເວົ້າແນວໃດ</h2><div class="rv"><blockquote><p>ເສື້ອໄດ້ຮັບແລ້ວ ງາມແລະຄຸນນະພາບດີຫລາຍ ໄວ້ມື້ຫນ້າສັ່ງນຳໃຫມ່ເດີ</p><cite>ຂໍ້ຄວາມຈາກລູກຄ້າທາງ WhatsApp</cite></blockquote><blockquote><p>ໂດຍຂອບໃຈ ເສື້ອງາມຫຼາຍ👍🏻</p><cite>ຂໍ້ຄວາມຈາກລູກຄ້າທາງ WhatsApp</cite></blockquote><figure><img src="img/t/rv_polo.webp" alt="ໂປໂລຕັດຕໍ່ສີ ຂາວ ແລະ ນ້ຳເງິນ" width="900" height="630" loading="lazy"><figcaption>ໂປໂລຕັດຕໍ່ສີ ຂາວ ແລະ ນ້ຳເງິນ</figcaption></figure></div></div></section>
-
-<section class="band svc" id="services">
-  <div class="wrap">
-    <h2>ບໍລິການຂອງເຮົາ</h2>
-    <p class="lead">ທີມງານ KT ເຮັດເອງຄົບວົງຈອນ ຕັ້ງແຕ່ຕັດຫຍິບ ຈົນເຖິງປັກ, ພິມໂລໂກ້ ແລະ ພິມຟີມ DTF.</p>
-    <div class="sgrid">
-      <article class="s"><img src="img/t/s_tee.webp" alt="ເສື້ອຢືດສັ່ງຜະລິດ" loading="lazy"><div><h3>ຕັດຫຍິບເສື້ອຢືດ</h3><p>ເສື້ອຢືດຄໍມົນ ມີຫຼາຍກວ່າ 40 ສີ ຫຼາຍຊະນິດຜ້າ ສຳລັບງານອີເວັ້ນ, ທີມ ແລະ ຮ້ານຄ້າ.</p></div></article>
-      <article class="s"><img src="img/t/s_polo.webp" alt="ເສື້ອໂປໂລຫຼາຍສີ" loading="lazy"><div><h3>ເສື້ອໂປໂລ ແລະ ຢູນິຟອມ</h3><p>ມີຫຼາຍກວ່າ 40 ສີ. ໂປໂລສີດຽວ ຫຼື ແຕ່ງສີ ຄໍ ແຂນ ຕົວ ຕາມແບບຂອງອົງກອນ.</p></div></article>
-      <article class="s"><img src="img/t/s_emb.webp" alt="ໂລໂກ້ປັກ" loading="lazy"><div><h3>ປັກໂລໂກ້</h3><p>ເຄື່ອງປັກຫຼາຍຫົວ ລາຍລະອຽດຄົມ ທົນທານ ໃຊ້ໄດ້ດົນ.</p></div></article>
-      <article class="s"><img src="img/t/s_print.webp" alt="ເສື້ອພິມລາຍສີສັນ" loading="lazy"><div><h3>ສະກີນ ແລະ DTF</h3><p>ພິມລາຍສີສັນເຕັມ ຊັດ ຕິດແໜ້ນ ທັງໂລໂກ້ນ້ອຍ ແລະ ລາຍໃຫຍ່ເຕັມຫຼັງ.</p></div></article>
-      <article class="s"><img src="img/t/s_own.webp" alt="ໂລໂກ້ປັກໃສ່ເສື້ອລູກຄ້າ" loading="lazy"><div><h3>ຮັບປັກ/ພິມ ໃສ່ເສື້ອລູກຄ້າ</h3><p>ມີເສື້ອ ຫຼື ສິນຄ້າຢູ່ແລ້ວ? ເອົາມາໃຫ້ເຮົາປັກ ຫຼື ພິມໂລໂກ້ໃຫ້ໄດ້.</p></div></article>
-      <article class="s"><img src="img/t/s_film.webp" alt="ຟີມ DTF ພິມສີເຕັມ" loading="lazy"><div><h3>ພິມຟີມ DTF</h3><p>ສົ່ງລາຍມາ ເຮົາພິມເປັນຟີມ DTF ສີເຕັມ ພ້ອມເອົາໄປຮີດໃສ່ເສື້ອເອງໄດ້ເລີຍ.</p></div></article>
-      <article class="s"><img src="img/t/s_small.webp" alt="ເຄື່ອງປັກກຳລັງປັກໂລໂກ້" loading="lazy"><div><h3>ຮັບປັກຍ່ອຍທຸກຢ່າງ</h3><p>ປັກຊື່, ໂລໂກ້, ອາມ, ໝວກ, ກະເປົາ, ຜ້າກັນເປື້ອນ, ແຈັກເກັດ. ໜ້ອຍ ຫຼື ຫຼາຍ ເອົາມາໃຫ້ເຮົາປັກໄດ້.</p></div></article>
-    </div>
-  <p class="note fdl"><a href="/uniform">ເລືອກຢູນິຟອມຕາມປະເພດວຽກ</a></p>
-  </div>
-</section>
 
 <section class="band" id="price"><div class="wrap"><h2>ລາຄາເລີ່ມຕົ້ນ</h2><p class="lead">ບໍ່ມີຂັ້ນຕ່ຳ. ລາຄານີ້ແມ່ນຕອນສັ່ງ 10–30 ໂຕ: ສັ່ງຫຼາຍກວ່ານີ້ ລາຄາຕໍ່ໂຕຖືກລົງ, ສັ່ງ 1–9 ໂຕ ລາຄາຕໍ່ໂຕສູງກວ່າ.</p><div class="pr"><article><h3>ເສື້ອຢືດ</h3><p class="v"><small>ເລີ່ມຕົ້ນ</small> <b>63.000</b> <span>ກີບ/ໂຕ</span></p><p>ຜ້າ TC, ເສື້ອເປົ່າ</p></article><article><h3>ເສື້ອໂປໂລ</h3><p class="v"><small>ເລີ່ມຕົ້ນ</small> <b>109.000</b> <span>ກີບ/ໂຕ</span></p><p>ຜ້າ Polyester, ເສື້ອເປົ່າ</p></article><article><h3>ປັກໂລໂກ້</h3><p class="v"><small>ເລີ່ມຕົ້ນ</small> <b>20.000</b> <span>ກີບ/ຈຸດ</span></p><p>ໜ້າເອິກ ຫຼື ແຂນ ບໍ່ເກີນ 10 cm</p></article><article><h3>ສະກີນ / DTF</h3><p class="v"><small>ເລີ່ມຕົ້ນ</small> <b>5.000</b> <span>ກີບ/ຈຸດ</span></p><p>ໂລໂກ້ນ້ອຍ 5 × 5 cm</p></article></div><p class="prn">ລາຄາເສື້ອແມ່ນເສື້ອເປົ່າ ໄຊສ໌ S–L, ຍັງບໍ່ລວມຄ່າປັກ ຫຼື ພິມ. ໄຊສ໌ໃຫຍ່ບວກເພີ່ມ. ຄ່າອອກແບບ ຫຼື ຕີລາຍປັກ ເລີ່ມຕົ້ນ 150.000 ກີບ/ລາຍ. ລາຄາຈິງຂຶ້ນກັບຜ້າ, ລາຍ ແລະ ຈຳນວນ.</p><p class="note fdl"><a href="/price">ເບິ່ງຕົວຢ່າງການຄິດລາຄາ</a></p><p class="cta"><a class="btn wa" href="https://wa.me/8562054463757?text=%E0%BA%AA%E0%BA%B0%E0%BA%9A%E0%BA%B2%E0%BA%8D%E0%BA%94%E0%BA%B5%20KT%20GARMENT%20%28%E0%BA%88%E0%BA%B2%E0%BA%81%E0%BB%80%E0%BA%A7%E0%BA%B1%E0%BA%9A%29%2C%20%E0%BA%82%E0%BB%8D%E0%BB%83%E0%BA%9A%E0%BA%AA%E0%BA%B0%E0%BB%80%E0%BB%9C%E0%BA%B5%E0%BA%A5%E0%BA%B2%E0%BA%84%E0%BA%B2" target="_blank" rel="noopener">ຂໍໃບສະເໜີລາຄາ</a></p></div></section>
 
@@ -569,14 +570,13 @@ html[lang=en] h1,html[lang=en] h2{letter-spacing:-.01em}
 </section>
 </main>
 
-<footer><div class="wrap"><nav class="fl" aria-label="ໜ້າອື່ນ"><a href="/uniform">ຮັບຕັດເສື້ອຢູນິຟອມ</a><a href="/polo">ສັ່ງເຮັດເສື້ອໂປໂລ</a><a href="/tshirt">ສັ່ງເຮັດເສື້ອຢືດ ແລະ ເສື້ອທີມ</a><a href="/embroidery">ຮັບປັກໂລໂກ້ ແລະ ປັກເສື້ອ</a><a href="/screen-dtf">ຮັບສະກີນເສື້ອ ແລະ ພິມ DTF</a><a href="/portfolio">ຜົນງານຕາມປະເພດທຸລະກິດ</a><a href="/price">ລາຄາຕັດເສື້ອ</a><a href="/guide">ວິທີເລືອກເສື້ອຢູນິຟອມ</a><a href="/en" lang="en">English</a></nav><span>© KT GARMENT · KT Uniform &amp; Fashion</span><a href="https://www.google.com/maps?q=17.9815536,102.6329121&amp;z=17" target="_blank" rel="noopener" style="color:inherit">ບ້ານໂພນເຄັງ ເມືອງໄຊເສດຖາ ນະຄອນຫຼວງວຽງຈັນ</a><span>ເສື້ອຢືດ · ໂປໂລ · ຢູນິຟອມ · ປັກ · ສະກີນ · DTF · ພິມຟີມ</span></div></footer>
+<footer><div class="wrap"><nav class="fl" aria-label="ໜ້າອື່ນ"><a href="/uniform">ຮັບຕັດເສື້ອຢູນິຟອມ</a><a href="/polo">ສັ່ງເຮັດເສື້ອໂປໂລ</a><a href="/tshirt">ສັ່ງເຮັດເສື້ອຢືດ ແລະ ເສື້ອທີມ</a><a href="/cap">ໝວກ</a><a href="/apron">ຜ້າກັນເປື້ອນ</a><a href="/bag">ກະເປົາຜ້າ</a><a href="/jacket">ແຈັກເກັດ</a><a href="/embroidery">ຮັບປັກໂລໂກ້ ແລະ ປັກເສື້ອ</a><a href="/screen-dtf">ຮັບສະກີນເສື້ອ ແລະ ພິມ DTF</a><a href="/portfolio">ຜົນງານຕາມປະເພດທຸລະກິດ</a><a href="/price">ລາຄາຕັດເສື້ອ</a><a href="/guide">ວິທີເລືອກເສື້ອຢູນິຟອມ</a><a href="/en" lang="en">English</a></nav><span>© KT GARMENT · KT Uniform &amp; Fashion</span><a href="https://www.google.com/maps?q=17.9815536,102.6329121&amp;z=17" target="_blank" rel="noopener" style="color:inherit">ບ້ານໂພນເຄັງ ເມືອງໄຊເສດຖາ ນະຄອນຫຼວງວຽງຈັນ</a><span>ເສື້ອຢືດ · ໂປໂລ · ຢູນິຟອມ · ປັກ · ສະກີນ · DTF · ພິມຟີມ</span></div></footer>
 
-<button type="button" class="ofab" data-order aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.4 6.6 16 4l-1.5 1.4a3.5 3.5 0 0 1-5 0L8 4 3.6 6.6l1.6 4 2-.7V20h9.6v-10l2 .7z"/></svg>ສັ່ງເສື້ອ</button>
 
 <nav class="mbar" aria-label="ຕິດຕໍ່ດ່ວນ">
 <a class="mt" href="tel:+8562054463757"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>ໂທ</a>
 <a class="mw" href="https://wa.me/8562054463757?text=%E0%BA%AA%E0%BA%B0%E0%BA%9A%E0%BA%B2%E0%BA%8D%E0%BA%94%E0%BA%B5%20KT%20GARMENT%20%28%E0%BA%88%E0%BA%B2%E0%BA%81%E0%BB%80%E0%BA%A7%E0%BA%B1%E0%BA%9A%29" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
-<button type="button" class="mo" data-order aria-haspopup="dialog">ສັ່ງເສື້ອ</button>
+<a class="mo" href="#services">ເບິ່ງສິນຄ້າ</a>
 </nav>
 <dialog id="odlg" aria-labelledby="of-t">
  <div class="of">
@@ -654,26 +654,44 @@ html[lang=en] h1,html[lang=en] h2{letter-spacing:-.01em}
 
 <script>
 {
-const W=[["g_r_sky", "Lao Skyway", "ສາຍການບິນ", "tee", "ເສື້ອຢືດ"],
+const W=[["g_n_customs", "ກົມພາສີ", "ປັກໂລໂກ້ໜ້າເອິກ ແລະ ແຂນ", "polo", "ໂປໂລ", 1],
+ ["g_d_teach", "ໂຮງຮຽນໄຊສົມພອນ", "ພິມ DTF ສີເຕັມ", "dtf", "ສະກີນ/DTF", 1],
+ ["g_r_jdb", "ທະນາຄານຮ່ວມພັດທະນາ", "JDB", "emb", "ງານປັກ", 1],
+ ["g_n_dao", "Dao Coffee", "ຮ້ານກາເຟ", "apron", "ຜ້າກັນເປື້ອນ", 1],
+ ["g_r_vone", "Vone Home Mart", "ຮ້ານຄ້າ", "polo", "ໂປໂລແຕ່ງສີ", 1],
+ ["g_r_kpn", "KPN", "ໝວກປັກໂລໂກ້", "cap", "ໝວກ", 1],
+ ["g_r_kham", "ຮ້ານຄຳ ວຽງຄຳ", "ກຳລັງປັກໃນໂຮງງານ", "emb", "ງານປັກ", 1],
+ ["g_r_vv", "ນ້ຳດື່ມ ວັງວຽງ", "Vang Vieng Drinking Water", "polo", "ໂປໂລ", 1],
+ ["g_r_sps", "SPS Sonephet Service", "ຊຸດຊ່າງ", "jacket", "ແຈັກເກັດ", 1],
+ ["g_n_waancap", "Waan Bakehouse", "ໝວກໃສ່ໂລໂກ້ຮ້ານ", "cap", "ໝວກ", 1],
+ ["g_d_lawyer", "Lawyer of the People", "ພິມໂລໂກ້ໜ້າເອິກ", "dtf", "ສະກີນ/DTF", 1],
+ ["g_r_pa", "Pa Fashion", "ໂປໂລຕັດຕໍ່ 2 ສີ", "polo", "ໂປໂລແຕ່ງສີ", 1],
+ ["g_d_chef", "ຂະໜົມຈີບ by Lita", "ພິມ DTF ສີເຕັມ", "dtf", "ສະກີນ/DTF", 1],
+ ["g_n_sn", "SN Wedding", "ໂລໂກ້ກາງຫຼັງ", "jacket", "ແຈັກເກັດ", 1],
+ ["g_d_vbm", "VBM", "ພິມໂລໂກ້ໜ້າ", "dtf", "ສະກີນ/DTF", 1],
+ ["g_n_dao2", "Dao Coffee", "ໂລໂກ້ 2 ອັນ ແລະ ຊື່ຮ້ານ", "apron", "ຜ້າກັນເປື້ອນ", 1],
+ ["g_r_vint", "Vintage 1992", "ແຈັກເກັດໜັງ", "jacket", "ແຈັກເກັດ", 1],
+ ["g_d_ny26", "AI Beauty Center", "ເສື້ອປີໃໝ່ 2026", "dtf", "ສະກີນ/DTF", 1],
+ ["g_n_aicha", "Ai-Cha", "ໝວກພິມລາຍສີເຕັມ", "cap", "ໝວກ", 1],
+ ["g_n_chef2", "ສວນອາຫານ", "ໂລໂກ້ຮ້ານໜ້າເອິກ", "apron", "ຜ້າກັນເປື້ອນ", 1],
+ ["g_n_home", "HOME ໂຮມ", "ໂລໂກ້ໃຫຍ່ກາງຫຼັງ", "jacket", "ແຈັກເກັດ", 1],
+ ["g_r_sky", "Lao Skyway", "ສາຍການບິນ", "tee", "ເສື້ອຢືດ"],
  ["g_c05_0", "ANOUSITH EXPRESS", "ຂົນສົ່ງ", "polo", "ໂປໂລ"],
- ["g_d_teach", "ໂຮງຮຽນໄຊສົມພອນ", "ພິມ DTF ສີເຕັມ", "dtf", "ສະກີນ/DTF"],
- ["g_r_vone", "Vone Home Mart", "ຮ້ານຄ້າ", "polo", "ໂປໂລແຕ່ງສີ"],
+ ["g_n_phubia", "Phu Bia Mining", "ບໍລິສັດບໍ່ແຮ່", "polo", "ໂປໂລແຕ່ງສີ"],
+ ["g_c18_1", "ທະນາຄານພັດທະນາລາວ", "LDB", "tee", "ເສື້ອຢືດ"],
+ ["g_c31_0", "ໄຟຟ້າລາວ ສາຂາຈຳປາສັກ", "EDL", "polo", "ໂປໂລແຕ່ງສີ"],
+ ["g_n_taf", "The Asia Foundation", "ອົງການສາກົນ", "polo", "ໂປໂລ"],
+ ["g_c32_1", "CP-Meiji", "ນົມ ແລະ ໂຍເກີດ", "polo", "ໂປໂລ"],
+ ["g_n_gtsez", "ເຂດເສດຖະກິດພິເສດ ສາມຫຼ່ຽມຄຳ", "ປັກໂລໂກ້ໜ້າເອິກ", "polo", "ໂປໂລ"],
+ ["g_n_siri", "Siri Hotel", "ໂຮງແຮມ", "tee", "ເສື້ອຢືດ"],
+ ["g_n_hydro", "Hydropower Services", "ໂປໂລແຕ່ງຄໍ ແລະ ແຂນ", "polo", "ໂປໂລແຕ່ງສີ"],
  ["g_cST_0", "ST ພັດທະນາອະສັງຫາ", "ບໍລິສັດ ເອັສທີ ພັດທະນາອະສັງຫາ ແລະ ການຄ້າ", "polo", "ໂປໂລແຕ່ງສີ"],
- ["g_d_vbm", "VBM", "ພິມໂລໂກ້ໜ້າ", "dtf", "ສະກີນ/DTF"],
  ["g_r_tradeemb", "ເຈົ້າໜ້າທີ່ການຄ້າ", "Trade Authority", "emb", "ງານປັກ"],
- ["g_r_vv", "ນ້ຳດື່ມ ວັງວຽງ", "Vang Vieng Drinking Water", "polo", "ໂປໂລ"],
- ["g_r_jdb", "ທະນາຄານຮ່ວມພັດທະນາ", "JDB", "emb", "ງານປັກ"],
  ["g_d_tosa", "Tosakanth", "ສະກີນສີດຽວ", "dtf", "ສະກີນ/DTF"],
  ["g_c10_0", "TS Company", "ຄົບຮອບ 15 ປີ", "polo", "ໂປໂລແຕ່ງສີ"],
- ["g_r_pa", "Pa Fashion", "ໂປໂລຕັດຕໍ່ 2 ສີ", "polo", "ໂປໂລແຕ່ງສີ"],
- ["g_c18_1", "ທະນາຄານພັດທະນາລາວ", "LDB", "tee", "ເສື້ອຢືດ"],
- ["g_d_chef", "ຂະໜົມຈີບ by Lita", "ພິມ DTF ສີເຕັມ", "dtf", "ສະກີນ/DTF"],
- ["g_r_sps", "SPS Sonephet Service", "ຊຸດຊ່າງ", "other", "ແຈັກເກັດ"],
  ["g_r_all", "All Connect", "ໂປໂລປັກດ້າຍຄຳ", "polo", "ໂປໂລແຕ່ງສີ"],
- ["g_c32_1", "CP-Meiji", "ນົມ ແລະ ໂຍເກີດ", "polo", "ໂປໂລ"],
  ["g_r_trade", "ເຈົ້າໜ້າທີ່ການຄ້າ", "Trade Authority", "polo", "ໂປໂລ"],
  ["g_r_skp", "ໂຮງຮຽນ SKP ແສງອາລຸນ", "ປັກກາໂຮງຮຽນ", "emb", "ງານປັກ"],
- ["g_c31_0", "ໄຟຟ້າລາວ ສາຂາຈຳປາສັກ", "EDL", "polo", "ໂປໂລແຕ່ງສີ"],
  ["g_d_bou9", "Tosakanth", "ພິມຊື່ ແລະ ເບີ", "dtf", "ສະກີນ/DTF"],
  ["g_r_voneemb", "Vone Home Mart", "ໂລໂກ້ໜ້າເອິກ", "emb", "ງານປັກ"],
  ["g_c21_0", "Douang Chan Plaza Hotel", "ໂຮງແຮມ", "polo", "ໂປໂລແຕ່ງສີ"],
@@ -681,29 +699,29 @@ const W=[["g_r_sky", "Lao Skyway", "ສາຍການບິນ", "tee", "ເສ
  ["g_c17_0", "International Relations", "ຮຸ່ນ 22", "tee", "ເສື້ອຢືດ"],
  ["g_r_viisa", "VIISA Beauty Hub", "ໂລໂກ້ໜ້າເອິກ", "emb", "ງານປັກ"],
  ["g_c34_0", "ສະຖາບັນຍຸຕິທຳແຫ່ງຊາດ", "ກົດໝາຍປົກຄອງ", "polo", "ໂປໂລແຕ່ງສີ"],
- ["g_d_ny26", "AI Beauty Center", "ເສື້ອປີໃໝ່ 2026", "dtf", "ສະກີນ/DTF"],
  ["g_r_uxo", "UXO-NRA", "ຄະນະກຳມະການຄຸ້ມຄອງແຫ່ງຊາດ (ຄຊກລ)", "emb", "ງານປັກ"],
  ["g_c08_1", "Paksong Origin", "Coffee Group", "polo", "ໂປໂລ"],
  ["g_r_toun", "ເສື້ອທີມ TOUN", "ພິມຊື່ ແລະ ເບີ", "tee", "ເສື້ອຢືດ"],
  ["g_r_simsav", "ໂຮງຮຽນ ສິມສະຫວັນ", "ປັກກາໂຮງຮຽນ", "emb", "ງານປັກ"],
  ["g_c00_1", "Good Morning Cafe", "ຄາເຟ", "polo", "ໂປໂລ"],
- ["g_r_kpn", "KPN", "ໝວກປັກໂລໂກ້", "other", "ໝວກ"],
- ["g_d_lawyer", "Lawyer of the People", "ພິມໂລໂກ້ໜ້າເອິກ", "dtf", "ສະກີນ/DTF"],
  ["g_c07_0", "KAPITAL", "Real Estate", "polo", "ໂປໂລ"],
- ["g_r_kham", "ຮ້ານຄຳ ວຽງຄຳ", "ກຳລັງປັກໃນໂຮງງານ", "emb", "ງານປັກ"],
  ["g_c27_1", "KATOON TRAVEL", "ບໍລິສັດທ່ອງທ່ຽວ", "tee", "ເສື້ອຢືດ"],
- ["g_c09_0", "SANGSA", "Smart Architecture", "other", "ແຈັກເກັດ"],
+ ["g_c09_0", "SANGSA", "Smart Architecture", "jacket", "ແຈັກເກັດ"],
  ["g_r_leon", "LEON", "ປັກໂລໂກ້", "emb", "ງານປັກ"],
  ["g_c12_0", "ນັກສຶກສາ ປທ ຮຸ່ນ XXII", "NAPPA", "polo", "ໂປໂລແຕ່ງສີ"],
  ["g_c15_0", "LALCO", "ສິນເຊື່ອ", "tee", "ເສື້ອຢືດ"],
  ["g_c28_0", "ທະນາຄານພັດທະນາຊົນນະບົດ", "RDB", "polo", "ໂປໂລ"],
- ["g_c43_0", "ໝູປີ້ງ ປາກເຊ", "ຮ້ານອາຫານ", "other", "ຜ້າກັນເປື້ອນ"],
+ ["g_c43_0", "ໝູປີ້ງ ປາກເຊ", "ຮ້ານອາຫານ", "apron", "ຜ້າກັນເປື້ອນ"],
  ["g_c13_1", "ສູນຄວາມງາມ ບົວສີ", "Beauty Expert", "polo", "ໂປໂລ"],
- ["g_r_waan", "Waan Bakehouse", "ເບເກີຣີ", "other", "ກະເປົາຜ້າ"],
+ ["g_r_waan", "Waan Bakehouse", "ເບເກີຣີ", "bag", "ກະເປົາຜ້າ"],
  ["g_c01_2", "SIDC", "ໂປໂລປັກໂລໂກ້", "polo", "ໂປໂລ"],
  ["g_c41_0", "ສະຫະພັນແມ່ຍິງ ວິທະຍາຄານການແພດກອງທັບ", "LWU", "polo", "ໂປໂລແຕ່ງສີ"],
- ["g_c00_0", "Good Morning Cafe", "ຄາເຟ", "other", "ຜ້າກັນເປື້ອນ"],
- ["g_r_vint", "Vintage 1992", "ແຈັກເກັດໜັງ", "other", "ແຈັກເກັດ"]];
+ ["g_c00_0", "Good Morning Cafe", "ຄາເຟ", "apron", "ຜ້າກັນເປື້ອນ"],
+ ["g_n_shichida", "Shichida Laos", "ໂຮງຮຽນ", "polo", "ໂປໂລ"],
+ ["g_n_sia", "ອົງການກວດກາແຫ່ງລັດ", "ຄະນະສະເພາະກິດ", "jacket", "ແຈັກເກັດ"],
+ ["g_n_waterpia", "Laos Waterpia", "ໂລໂກ້ໜ້າ ແລະ ຊື່ບໍລິສັດຫຼັງ", "polo", "ໂປໂລ"],
+ ["g_n_richlao", "Rich Lao Valuation", "ໂລໂກ້ໜ້າ, ແຂນ ແລະ ຫຼັງ", "polo", "ໂປໂລ"],
+ ["g_n_svs", "SVS power engineer", "ບໍລິສັດໄຟຟ້າ", "polo", "ໂປໂລ"]];
 const RACK=['trim_33','trim_09','trim_36','trim_11','trim_19','trim_14','trim_34','trim_16','trim_35','trim_20','trim_32','trim_21','trim_25','polo_00','polo_19'];
 const FAB=[["fab_cottonpoly", "Cotton Poly"], ["fab_polyester", "Polyester"], ["fab_tclacoste", "TC Lacoste"], ["fab_fancy", "Fancy"], ["fab_semicomb32", "Semi-Comb 32"]];
 {const b=document.getElementById('mbtn'),m=document.getElementById('menu'),t=o=>{m.classList.toggle('open',o);b.setAttribute('aria-expanded',o)};
@@ -714,7 +732,7 @@ const $=id=>document.getElementById(id);
 let list=[],idx=0;
 const dlg=$('dlg'),lbimg=$('lbimg'),lbt=$('lbt');
 function show(i){idx=(i+list.length)%list.length;lbimg.src='img/'+list[idx][0]+'.jpg';lbimg.alt=list[idx][1];lbt.textContent=list[idx][1];$('lw').href='https://wa.me/8562054463757?text='+encodeURIComponent('ສະບາຍດີ KT GARMENT (ຈາກເວັບ), ຢາກໄດ້ແບບນີ້: '+list[idx][1]+'\nhttps://ktgarment.com/img/'+list[idx][0]+'.jpg')}
-function openLB(arr,i){list=arr;show(i);if(dlg.showModal)dlg.showModal()}
+function openLB(arr,i){list=arr;$('lp').style.visibility=$('ln').style.visibility=arr.length>1?'':'hidden';show(i);if(dlg.showModal)dlg.showModal()}
 $('lp').onclick=()=>show(idx-1);$('ln').onclick=()=>show(idx+1);$('lx').onclick=()=>dlg.close();
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
 {let x0=null,y0=0;lbimg.addEventListener('touchstart',e=>{x0=e.touches.length===1?e.touches[0].clientX:null;y0=e.touches[0].clientY},{passive:true});lbimg.addEventListener('touchend',e=>{if(x0===null)return;const c=e.changedTouches[0],d=c.clientX-x0;if(Math.abs(d)>45&&Math.abs(d)>1.5*Math.abs(c.clientY-y0))show(idx+(d<0?1:-1));x0=null})}
@@ -724,12 +742,12 @@ dlg.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(idx-1);if(e.key==
 $('wall').innerHTML=['vone','sky','trade','pa','vv','sps'].map((k,i)=>{const w=W.find(x=>x[0]==='g_r_'+k);return `<figure><img src="img/t/h_${k}.webp" alt="${esc(w[1])}" ${i>3?'loading="lazy"':i<2?'fetchpriority="high"':''}></figure>`}).join('');
 
 // work grid with filter
-const F=[['all','ທັງໝົດ'],['polo','ໂປໂລ'],['tee','ເສື້ອຢືດ'],['dtf','ສະກີນ/DTF'],['emb','ງານປັກໃກ້ໆ'],['other','ແຈັກເກັດ ໝວກ ອື່ນໆ']];
+const F=[['all','ທັງໝົດ'],['polo','ໂປໂລ'],['tee','ເສື້ອຢືດ'],['dtf','ສະກີນ/DTF'],['emb','ງານປັກໃກ້ໆ'],['jacket','ແຈັກເກັດ'],['cap','ໝວກ'],['apron','ຜ້າກັນເປື້ອນ'],['bag','ກະເປົາຜ້າ']];
 const FIRST=12;let cur='all',full=false;
 function renderWork(){
   const all=W.filter(w=>cur==='all'||w[3]===cur),items=full?all:all.slice(0,FIRST);
   $('more').parentNode.hidden=items.length===all.length;
-  $('grid').innerHTML=items.map((w,i)=>`<figure class="work" tabindex="0" role="button" data-i="${i}"><div class="ph"><img src="img/t/${w[0]}.webp" alt="${esc(w[1])}" loading="lazy"></div><figcaption><b>${esc(w[1])}</b><small>${esc(w[2])}</small><br><span class="tag">${esc(w[4])}</span></figcaption></figure>`).join('');
+  $('grid').innerHTML=items.map((w,i)=>`<figure class="work" tabindex="0" role="button" data-i="${i}"><div class="ph"><img src="img/t/${w[0]}.webp" alt="${esc(w[1])}" loading="lazy">${w[5]?'<span class="real">ງານຈິງ</span>':''}</div><figcaption><b>${esc(w[1])}</b><small>${esc(w[2])}</small><br><span class="tag">${esc(w[4])}</span></figcaption></figure>`).join('');
   $('grid').onclick=e=>{const f=e.target.closest('.work');if(f)openLB(items.map(w=>[w[0],w[1]]),+f.dataset.i)};
   $('grid').onkeydown=e=>{const f=e.target.closest('.work');if(f&&(e.key==='Enter'||e.key===' ')){e.preventDefault();openLB(items.map(w=>[w[0],w[1]]),+f.dataset.i)}};
   $('chips').innerHTML=F.map(f=>`<button type="button" data-f="${f[0]}" aria-pressed="${f[0]===cur}">${f[1]} <small>(${f[0]==='all'?W.length:W.filter(w=>w[3]===f[0]).length})</small></button>`).join('');
@@ -755,7 +773,9 @@ $('fab').onkeydown=e=>{const f=e.target.closest('.f');if(f&&(e.key==='Enter'||e.
 const LOGOS=[['sky','Lao Skyway',0],['anousith','Anousith Express','#b3131d'],['ltc','ລາວ ໂທລະຄົມ',0],['edl','ໄຟຟ້າລາວ',0],['c01','ທະນາຄານພັດທະນາລາວ',1],['jdb','ທະນາຄານຮ່ວມພັດທະນາ','#1238c8'],['phubia','Phu Bia Mining',0],['nt2','Nam Theun 2','#0f5f8c'],['customs','ພາສີ',0],['c06','ທະນາຄານພັດທະນາຊົນນະບົດ',0],['c10','CP-Meiji',0],['dao','Dao Coffee',0],['taf','The Asia Foundation',0],['gtsez','ເຂດເສດຖະກິດພິເສດ ສາມຫຼ່ຽມຄຳ',0],['lalco','LALCO','#161616'],['siri','Siri Hotel',0],['dc','Douang Chan Plaza Hotel',0],['uxo','UXO-NRA',0],['c20','ອົງການກວດກາແຫ່ງລັດ',0],['hydro','Hydropower Services',0],['kpn','KPN',0],['shichida','Shichida Laos',0],['c12','ສະຖາບັນຍຸຕິທຳແຫ່ງຊາດ',0],['c19','ສະຫະພັນແມ່ຍິງ ວິທະຍາຄານການແພດກອງທັບ',0],['c00','Laos Waterpia',0],['c08','SVS power engineer',0],['n_paksong','Paksong Origin Coffee Group',0],['c03','Rich Lao Valuation','#1c315c'],['n_kapital','KAPITAL Real Estate',0],['n_gmc','Good Morning Cafe',0]];
 const BL=[['01','ຂາວ','#f4f4f2'],['03','ຄຣີມ','#ece3d0'],['09','ສີຄຳ','#c9952f'],['10','ສົ້ມ','#d4612f'],['15','ແດງສົດ','#e01515'],['17','ແດງເຂັ້ມ','#9b1328'],['20','ນ້ຳຕານສົ້ມ','#a9561f'],['22','ນ້ຳຕານໄໝ້','#4a2a22'],['25','ຂຽວປ່າ','#1f4d2c'],['28','ຟ້າອ່ອນ','#a9c6ea'],['32','ຟ້ານ້ຳເງິນສົດ','#1d3fd0'],['33','ຟ້ານ້ຳເງິນ','#213f8f'],['35','ກົມທ່າ','#1b2550'],['grey','ເທົາເຂັ້ມ','#464647'],['40','ດຳ','#151515'],['blackred','ດຳແຂບແດງ','linear-gradient(90deg,#151515 50%,#e01515 50%)']],num=b=>/^\d/.test(b[0])?'#'+b[0]+' ':'';
 $('lgm').onclick=e=>{const o=$('logos').classList.toggle('all');e.currentTarget.setAttribute('aria-expanded',o);e.currentTarget.textContent=o?'ສະແດງໜ້ອຍລົງ':'ເບິ່ງລູກຄ້າທັງໝົດ';if(!o)$('clients').scrollIntoView()};
-$('logos').innerHTML=LOGOS.map(l=>`<figure class="lg${l[2]?' dk':''}"${typeof l[2]==='string'?` style="background:${l[2]};border-color:${l[2]}"`:''}><img src="img/t/logo_${l[0]}.webp" alt="${esc(l[1])}" title="${esc(l[1])}" loading="lazy"></figure>`).join('');
+const LM={"sky": ["g_r_sky"], "anousith": ["g_c05_0"], "edl": ["g_c31_0"], "c01": ["g_c18_1"], "jdb": ["g_r_jdb"], "phubia": ["g_n_phubia"], "customs": ["g_n_customs"], "c06": ["g_c28_0"], "c10": ["g_c32_1"], "dao": ["g_n_dao", "g_n_dao2"], "taf": ["g_n_taf"], "gtsez": ["g_n_gtsez"], "lalco": ["g_c15_0"], "siri": ["g_n_siri"], "dc": ["g_c21_0"], "uxo": ["g_r_uxo"], "c20": ["g_n_sia"], "hydro": ["g_n_hydro"], "kpn": ["g_r_kpn"], "shichida": ["g_n_shichida"], "c12": ["g_c34_0"], "c19": ["g_c41_0"], "c00": ["g_n_waterpia"], "c08": ["g_n_svs"], "n_paksong": ["g_c08_1"], "c03": ["g_n_richlao"], "n_kapital": ["g_c07_0"], "n_gmc": ["g_c00_1", "g_c00_0"]};
+$('logos').innerHTML=LOGOS.map(l=>{const w=LM[l[0]],st=typeof l[2]==='string'?` style="background:${l[2]};border-color:${l[2]}"`:'',im=`<img src="img/t/logo_${l[0]}.webp" alt="${esc(l[1])}" loading="lazy">`,c='lg'+(l[2]?' dk':'');return w?`<button type="button" class="${c}" data-l="${l[0]}" title="${esc(l[1])}"${st}>${im}</button>`:`<figure class="${c}" title="${esc(l[1])}"${st}>${im}</figure>`}).join('');
+$('logos').onclick=e=>{const b=e.target.closest('[data-l]');if(b)openLB(LM[b.dataset.l].map(k=>W.find(w=>w[0]===k)).map(w=>[w[0],w[1]]),0)};
 $('blanks').innerHTML=BL.map((b,i)=>`<figure class="bl${['01','03','15','25','28','32','35','40'].includes(b[0])?' k':''}" tabindex="0" role="button" data-i="${i}"><div class="ph"><img src="img/t/blank_${b[0]}.webp" alt="ເສື້ອໂປໂລເປົ່າ ສີ${esc(b[1])}" loading="lazy"></div><figcaption><i style="background:${b[2]}"></i><span>${num(b)}${esc(b[1])}</span></figcaption></figure>`).join('');
 $('bgm').onclick=e=>{const o=$('blanks').classList.toggle('all');e.currentTarget.setAttribute('aria-expanded',o);e.currentTarget.textContent=o?'ສະແດງໜ້ອຍລົງ':'ເບິ່ງທັງ 16 ສີ';if(!o)$('colours').scrollIntoView()};
 const bll=BL.map(b=>['blank_'+b[0],'ໂປໂລ Cotton Poly · '+num(b)+b[1]]);
@@ -979,6 +999,50 @@ f.addEventListener('submit',e=>{
 
 {
 const EN={
+"ກົມພາສີ":"Lao Customs",
+"ປັກໂລໂກ້ໜ້າເອິກ ແລະ ແຂນ":"Embroidered chest and sleeve",
+"ຮ້ານກາເຟ":"Coffee shop",
+"ໂລໂກ້ 2 ອັນ ແລະ ຊື່ຮ້ານ":"Two logos and shop name",
+"ສວນອາຫານ":"Garden restaurant",
+"ໂລໂກ້ຮ້ານໜ້າເອິກ":"Restaurant logo on the chest",
+"ໝວກໃສ່ໂລໂກ້ຮ້ານ":"Cap with shop logo",
+"ໝວກພິມລາຍສີເຕັມ":"Cap with full-colour print",
+"ໂລໂກ້ກາງຫຼັງ":"Logo on the back",
+"HOME ໂຮມ":"HOME",
+"ໂລໂກ້ໃຫຍ່ກາງຫຼັງ":"Large logo on the back",
+"ບໍລິສັດບໍ່ແຮ່":"Mining company",
+"ໂຮງຮຽນ":"School",
+"ອົງການສາກົນ":"International organisation",
+"ເຂດເສດຖະກິດພິເສດ ສາມຫຼ່ຽມຄຳ":"Golden Triangle SEZ",
+"ປັກໂລໂກ້ໜ້າເອິກ":"Embroidered chest logo",
+"ໂຮງແຮມ":"Hotel",
+"ໂປໂລແຕ່ງຄໍ ແລະ ແຂນ":"Polo with coloured collar and sleeves",
+"ອົງການກວດກາແຫ່ງລັດ":"State Inspection Authority",
+"ຄະນະສະເພາະກິດ":"Task force",
+"ໂລໂກ້ໜ້າ ແລະ ຊື່ບໍລິສັດຫຼັງ":"Logo in front, company name on the back",
+"ໂລໂກ້ໜ້າ, ແຂນ ແລະ ຫຼັງ":"Logo on chest, sleeve and back",
+"ບໍລິສັດໄຟຟ້າ":"Electrical company",
+"ເສື້ອໂປໂລ":"Polo shirts",
+"ເສື້ອຢືດ":"T-shirts",
+"ແຈັກເກັດ":"Jacket",
+"ໝວກ":"Cap",
+"ຜ້າກັນເປື້ອນ":"Apron",
+"ກະເປົາຜ້າ":"Tote bag",
+"ສີດຽວ ຫຼື ແຕ່ງສີ, ມີຫຼາຍກວ່າ 40 ສີ.":"Plain or colour-trimmed, more than 40 colours.",
+"ຄໍມົນ ສຳລັບທີມ, ງານອີເວັ້ນ ແລະ ຮ້ານຄ້າ.":"Round neck, for teams, events and shops.",
+"ຊຸດຊ່າງ ແລະ ແຈັກເກັດທີມງານ.":"Workwear and staff jackets.",
+"ປັກ ຫຼື ພິມໂລໂກ້ໜ້າໝວກ.":"Logo embroidered or printed on the front.",
+"ສຳລັບຄາເຟ່ ແລະ ຮ້ານອາຫານ.":"For cafes and restaurants.",
+"ໃສ່ໂລໂກ້ຮ້ານ ຫຼື ງານກິດຈະກຳ.":"With your shop or event logo.",
+"ສິນຄ້າ":"Products",
+"ກົດເບິ່ງຮູບ ແລະ ລາຍລະອຽດຂອງແຕ່ລະຢ່າງ.":"Tap a product to see pictures and details.",
+"ບໍລິການປັກ ແລະ ພິມ":"Embroidery and printing",
+"ເບິ່ງສິນຄ້າ":"See products",
+"ກົດໂລໂກ້ ເພື່ອເບິ່ງງານທີ່ເຮັດໃຫ້.":"Tap a logo to see the work.",
+"ງານຈິງ":"Real photo",
+"ລູກຄ້າ":"Customers",
+"ປ້າຍ \"ງານຈິງ\" ແມ່ນຮູບຖ່າຍເສື້ອ ຫຼື ສິນຄ້າທີ່ເຮັດແລ້ວ. ຮູບອື່ນມີທັງຮູບຖ່າຍ ແລະ ຮູບແບບ (Mockup).":"\"Real photo\" marks photos of finished items. The others are a mix of photos and design mockups.",
+
 "ເສື້ອໄດ້ຮັບແລ້ວ ງາມແລະຄຸນນະພາບດີຫລາຍ ໄວ້ມື້ຫນ້າສັ່ງນຳໃຫມ່ເດີ":"I have received the shirts. Beautiful and very good quality. I will order from you again.",
 "ໂດຍຂອບໃຈ ເສື້ອງາມຫຼາຍ👍🏻":"Thank you, the shirts are very beautiful 👍🏻",
 "ລູກຄ້າເວົ້າແນວໃດ":"What customers say",
